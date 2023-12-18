@@ -249,7 +249,7 @@ namespace MyNamespace
     }
 }
 ```
-## Method conventions
+## Method Conventions
 You should always try to split your methods into more concrete, and meaningfull methods. This enhances code maintainability.
 When you are working with inheritance if a local value used by a method could be modified in a override implementation of the method, instead of making the method overrideable, create a virtual property that holds the value and can be overrided, this improves code maintainability and cyclomatic complexity.
 
